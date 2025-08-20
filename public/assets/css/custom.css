@@ -1,0 +1,231 @@
+
+ .courses_wrapper_inner{
+    border: 1px solid #ccc;
+    padding: 0;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+  } 
+  
+  img{
+    max-width:100%;
+  }
+  .courses_wrapper_inner article figure {
+    margin: 0;
+    padding: 0;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+ article .article-body {
+    padding: 12px;
+}
+
+.course-author img {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 5px;
+    max-width: 100%;
+    transform-origin: center;
+    transition: transform 0.4s ease-in-out;
+}
+.course-author a{
+    color: #000;
+}
+
+
+.btn-wrapper .watch_now {
+    background: #f8b739;
+    border: 1px solid #f8b739;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+.btn-wrapper .watch_now:hover{
+    background: transparent;
+    color: #f8b739;
+    
+}
+
+
+
+/* new  */
+
+#video-discription {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 56.25%;
+  }
+  
+  #video-discription iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+  }
+  
+  .video-li {
+  
+    padding: 18px;
+    border-radius: 3px;
+    background: #fff;
+    border: 1px solid #f1f1f1;
+    box-shadow: 0 3px 1px -2px rgba(0, 0, 0, .2), 0 2px 2px 0 rgba(0, 0, 0, .14), 0 1px 5px 0 rgba(0, 0, 0, .12);
+  
+  }
+  
+  .playlist {
+    height: 300px;
+    overflow: hidden;
+    overflow-y: scroll;
+  }
+  
+  /* Works on Firefox */
+  .playlist {
+    scrollbar-width: thin;
+    scrollbar-color: blue orange;
+  }
+  
+  /* Works on Chrome, Edge, and Safari */
+  .playlist::-webkit-scrollbar {
+    width: 5px;
+  }
+  
+  .playlist::-webkit-scrollbar-track {
+    background: #fff;
+  }
+  
+  .playlist::-webkit-scrollbar-thumb {
+    background-color: blue;
+    border-radius: 20px;
+    border: 3px solid orange;
+  }
+  
+  
+  .discription_tabs li button {
+    background: transparent;
+    appearance: none;
+    border: none;
+    padding: 0 10px;
+    margin-left: 15px;
+    border-bottom: 3px solid transparent;
+    font-size: 1.2rem;
+  }
+  
+  .discription_tabs li:first-child button {
+    margin-left: 0;
+  }
+  
+  .discription_tabs li button.active {
+    border-color: #f8b739;
+  }
+  
+  
+  .round_in {
+    position: relative;
+    display: block;
+  }
+  
+  .round_in input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+  }
+  
+  
+  .round_in .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 25px;
+    width: 25px;
+    background-color: #eee;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  .round_in:hover input~.checkmark {
+    background-color: #ccc;
+  }
+  
+  
+  .round_in .checkmark.checkmarkactive {
+    background-color: #2196F3;
+  }
+  
+  
+  .round_in .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+  }
+  
+  
+  .round_in .checkmark.checkmarkactive:after {
+    display: block;
+  }
+  
+  
+  .round_in .checkmark:after {
+    left: 10px;
+    top: 7px;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+  }
+  
+  .playlisttitle-right>h3 {
+    color: #1F2029;
+    font-size: 22px;
+    position: relative;
+    display: block;
+  }
+  
+  .playlisttitle-right>h3:after {
+    content: '';
+    height: 3px;
+    background: #1F2029;
+    width: 100%;
+    display: inline-block;
+  }
+  
+  
+  
+  .wrapper h5 {
+    font-size: 1rem;
+  }
+  
+  .Videowrapper .wrapper img {
+    width: 30px;
+    height: 30px;
+    max-width: unset;
+  }
+  
+  .innerContainer {
+    background: #fff;
+    padding: 20px;
+  }
+  
+  .tab-content_inner ul{
+    padding-left: 15px;
+  }
+  
+  .tab-content_inner p{
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
